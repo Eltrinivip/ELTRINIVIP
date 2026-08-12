@@ -3,28 +3,230 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>EL TRINI VIP</title>
-  <link rel="stylesheet" href="styles.css">
+  <title>EL TRINI VIP - Pronósticos Deportivos</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Montserrat', 'Segoe UI', sans-serif;
+    }
+
+    body {
+      background-color: #0a0a0a;
+      color: #ffffff;
+      text-align: center;
+      padding-bottom: 100px;
+    }
+
+    .container {
+      max-width: 480px;
+      margin: 0 auto;
+      padding: 20px;
+    }
+
+    /* ESTILO DORADO VIP */
+    .gold-text {
+      color: #D4AF37;
+      text-shadow: 0 0 10px rgba(212, 175, 55, 0.3);
+    }
+
+    .gold-border {
+      border: 2px solid #D4AF37 !important;
+      box-shadow: 0 0 15px rgba(212, 175, 55, 0.2);
+    }
+
+    /* ENCABEZADO Y PERFIL */
+    h1 {
+      font-size: 28px;
+      font-weight: 900;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+      line-height: 1.2;
+    }
+
+    .profile-img {
+      width: 240px;
+      height: 240px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin: 20px 0;
+    }
+
+    .subtitle {
+      font-size: 15px;
+      color: #cccccc;
+      line-height: 1.6;
+      margin-bottom: 20px;
+    }
+
+    /* BOTONES PRINCIPALES */
+    .btn-telegram {
+      display: block;
+      width: 100%;
+      background: linear-gradient(135deg, #D4AF37 0%, #FFD700 100%);
+      color: #000000;
+      text-decoration: none;
+      font-weight: 900;
+      font-size: 17px;
+      padding: 16px 0;
+      border-radius: 10px;
+      text-transform: uppercase;
+      box-shadow: 0 4px 20px rgba(255, 215, 0, 0.3);
+      margin: 20px 0;
+    }
+
+    /* TARJETAS DE ESTADÍSTICAS */
+    .card {
+      background-color: #121212;
+      border-radius: 12px;
+      padding: 20px;
+      margin: 15px 0;
+      text-align: center;
+    }
+
+    .card-number {
+      font-size: 36px;
+      font-weight: 900;
+    }
+
+    .card-title {
+      font-size: 14px;
+      font-weight: 700;
+      text-transform: uppercase;
+      margin: 5px 0;
+      letter-spacing: 1px;
+    }
+
+    .card-desc {
+      font-size: 13px;
+      color: #aaaaaa;
+    }
+
+    /* TESTIMONIOS Y REFERENCIAS */
+    .section-title {
+      font-size: 22px;
+      font-weight: 900;
+      margin: 35px 0 15px 0;
+      text-transform: uppercase;
+    }
+
+    .testimonial-img {
+      width: 100%;
+      border-radius: 10px;
+      margin: 10px 0;
+      border: 1px solid #333;
+    }
+
+    .about-box {
+      text-align: left;
+      font-size: 14px;
+      color: #dddddd;
+      line-height: 1.6;
+      background: #121212;
+      padding: 20px;
+      border-radius: 10px;
+      margin: 20px 0;
+    }
+
+    /* BARRA FIJA INFERIOR (STICKY) */
+    .sticky-bar {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      background-color: #D4AF37;
+      padding: 12px 15px;
+      box-shadow: 0 -4px 15px rgba(0,0,0,0.8);
+      z-index: 999;
+    }
+
+    .sticky-bar p {
+      font-size: 11px;
+      font-weight: 900;
+      color: #000000;
+      text-transform: uppercase;
+      margin-bottom: 6px;
+    }
+
+    .btn-sticky {
+      display: block;
+      background-color: #000000;
+      color: #FFFFFF;
+      text-decoration: none;
+      font-weight: 800;
+      font-size: 14px;
+      padding: 10px 0;
+      border-radius: 6px;
+      text-transform: uppercase;
+    }
+  </style>
 </head>
 <body>
+
   <div class="container">
-    <img src="0c4bb67d-5a85-46ff-b0ee-12fdd2e01543.png" alt="Perfil" class="profile-img">
     
-    <h1>EL TRINI VIP®</h1>
-    <p class="subtitle">🏆 PRONÓSTICOS DEPORTIVOS 🏆</p>
-    <p class="desc">Pronósticos y contenido premium a diario 🚀</p>
+    <!-- ENCABEZADO -->
+    <h1>DOMINA LOS PRONÓSTICOS CON <br><span class="gold-text">EL TRINI VIP</span></h1>
+    
+    <p class="subtitle">
+      Estrategia, disciplina y análisis profesional. Transformamos la información deportiva en resultados constantes día a día.
+    </p>
 
     <a href="https://t.me/+c8NLspL9g9UyYjVh" class="btn-telegram" target="_blank">
-      ABRIR EN TELEGRAM
+      ✈️ Unirme al Canal Gratis
     </a>
 
-    <p class="urgency">🔥 ÚLTIMAS PLAZAS 🔥</p>
-    <p class="rating">⭐⭐⭐⭐⭐ ⚽ FÚTBOL • 🏀 NBA • ⚾ MLB • 🏈 NFL</p>
+    <!-- IMAGEN DE MARCA -->
+    <img src="0c4bb67d-5a85-46ff-b0ee-12fdd2e01543.png" alt="El Trini VIP" class="profile-img gold-border">
 
-    <p class="timer-title">Próximo pronóstico gratuito en</p>
-    <div id="countdown" class="timer">00h 59m 50s</div>
+    <!-- MÉTRICAS DE IMPACTO -->
+    <h2 class="section-title gold-text">LO QUE NOS HACE ÚNICOS</h2>
+
+    <div class="card gold-border">
+      <div class="card-number gold-text">+92%</div>
+      <div class="card-title">Precisión Comprobada</div>
+      <p class="card-desc">Análisis de cuotas y lecturas previas de cada evento deportivo.</p>
+    </div>
+
+    <div class="card gold-border">
+      <div class="card-number gold-text">VIP</div>
+      <div class="card-title">Información Privilegiada</div>
+      <p class="card-desc">Acceso a selecciones exclusivas de Fútbol, NBA, MLB y NFL.</p>
+    </div>
+
+    <a href="https://t.me/+c8NLspL9g9UyYjVh" class="btn-telegram" target="_blank">
+      ✈️ Entrar al Grupo Gratuito
+    </a>
+
+    <!-- REFERENCIAS Y PRUEBA SOCIAL -->
+    <h2 class="section-title">RESULTADOS DE LA COMUNIDAD</h2>
+    <p class="subtitle" style="margin-bottom: 10px;">Capturas reales de miembros ganando en nuestro Telegram:</p>
+    
+    <!-- Reemplaza o agrega tus imágenes de testimonios aquí -->
+    <img src="testimonio1.png" alt="Resultado Telegram 1" class="testimonial-img">
+    <img src="testimonio2.png" alt="Resultado Telegram 2" class="testimonial-img">
+
+    <!-- SOBRE NOSOTROS -->
+    <h2 class="section-title gold-text">SOBRE EL TRINI VIP</h2>
+    <div class="about-box gold-border">
+      <p style="margin-bottom: 10px;">
+        Nuestra misión es brindarte transparencia y una gestión de bankroll responsable para rentabilizar tus pronósticos.
+      </p>
+      <p>
+        No dependemos de la suerte, sino del estudio diario de datos e información en tiempo real. Únete hoy sin costo.
+      </p>
+    </div>
+
   </div>
 
-  <script src="script.js"></script>
+  <!-- BARRA PEGAJOSA INFERIOR -->
+  <div class="sticky-bar">
+    <p>ÚNETE A LA COMUNIDAD DE GANADORES</p>
+    <a href="https://t.me/+c8NLspL9g9UyYjVh" class="btn-sticky" target="_blank">
+      ✈️ ¡Quiero Entrar Gratis Ahora!
+    </a>
+  </div>
+
 </body>
 </html>
